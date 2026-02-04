@@ -1,0 +1,49 @@
+/* ===== GLOBAL ===== */
+body {
+  background: #f4f7fb;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== CARD ===== */
+.card {
+  border-radius: 14px;
+  border: none;
+}
+
+/* ===== TABLE ===== */
+.table {
+  background: #fff;
+}
+
+.table thead {
+  background: #0d6efd;
+  color: white;
+}
+
+.table th,
+.table td {
+  vertical-align: middle;
+  text-align: center;
+}
+
+/* ===== ACTION BUTTONS ===== */
+.action-btn {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: 50%;
+}
+
+/* ===== SEARCH BAR ===== */
+.search-input {
+  max-width: 280px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .search-input {
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 10px;
+  }
+}
